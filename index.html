@@ -4,247 +4,264 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>firewall-engineer – Network Security Engineer</title>
-<meta name="description" content="Network Security Engineer cu peste 15 ani în IT: firewall-uri, VPN, data center. Disponibil pentru contracte B2B și angajare.">
+<meta name="description" content="Network Security Engineer cu peste 15 ani în IT: firewall-uri, VPN, data center. Disponibil pentru contracte B2B.">
+<link rel="alternate" hreflang="ro" href="https://firewall-engineer.github.io/?lang=ro">
+<link rel="alternate" hreflang="en" href="https://firewall-engineer.github.io/?lang=en">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
-body{margin:0;background:#F6F7F9}
+html{scroll-behavior:smooth}
+body{margin:0;background:#F6F7F9;font-family:'IBM Plex Sans',system-ui,sans-serif;color:#0E1726;line-height:1.55}
 a{color:#0F766E}a:hover{color:#115E59}
+.mono{font-family:'IBM Plex Mono',monospace}
+.wrap{max-width:1120px;margin:0 auto;padding-left:24px;padding-right:24px;box-sizing:border-box}
+.dark{background:#0E1726;color:#E8EDF3}
+.topbar{padding-top:20px;padding-bottom:20px;display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center}
+.logo{font-weight:500;font-size:16px;color:#E8EDF3;text-decoration:none}
+.nav{display:flex;flex-wrap:wrap;gap:24px;align-items:center;font-size:15px}
+.nav a{color:#C7D0DB;text-decoration:none}.nav a:hover{color:#FFFFFF}
+.lang{display:flex;border:1px solid #3A4A5E;border-radius:8px;overflow:hidden}
+.lang button{font:500 13px 'IBM Plex Mono',monospace;background:transparent;color:#C7D0DB;border:0;padding:8px 12px;min-height:36px;cursor:pointer}
+.lang button[aria-pressed="true"]{background:#0F766E;color:#FFFFFF}
+.hero{padding-top:72px;padding-bottom:96px;display:flex;flex-wrap:wrap;gap:48px;align-items:center}
+.hero-main{flex:999 1 520px;min-width:0;display:flex;flex-direction:column;gap:24px}
+.eyebrow{margin:0;font-size:14px;color:#8FE3D6}
+h1{margin:0;font-size:56px;line-height:1.08;font-weight:700;letter-spacing:-0.02em}
+.lead{margin:0;font-size:20px;color:#C7D0DB;max-width:660px}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}
+.btn{background:#0F766E;color:#FFFFFF;text-decoration:none;font-weight:600;font-size:16px;padding:14px 24px;border-radius:8px;text-align:center}
+.btn:hover{background:#115E59;color:#FFFFFF}
+.btn-ghost{border:1px solid #3A4A5E;color:#E8EDF3;text-decoration:none;font-weight:500;font-size:16px;padding:13px 24px;border-radius:8px}
+.btn-ghost:hover{color:#FFFFFF;border-color:#8A98AA}
+.term{flex:1 1 300px;background:#131D2C;border:1px solid #2A3A4E;border-radius:12px;padding:24px;font-size:14px;line-height:1.9;color:#C7D0DB;display:grid;grid-template-columns:auto 1fr;column-gap:16px}
+.term p{margin:0}.term .k{color:#8A98AA}.term .c{color:#8FE3D6}
+.term .cmd{grid-column:1 / -1;margin-bottom:8px;color:#8FE3D6}
+section{padding-top:48px;padding-bottom:48px;display:flex;flex-direction:column;gap:40px}
+.sec-head{display:flex;flex-direction:column;gap:12px;max-width:680px}
+.sec-num{margin:0;font-size:14px;color:#0F766E}
+h2{margin:0;font-size:36px;line-height:1.2}
+h3{margin:0;font-size:20px}
+.cards{display:flex;flex-wrap:wrap;gap:20px}
+.card{flex:1 1 300px;background:#FFFFFF;border:1px solid #E1E6EC;border-radius:12px;padding:28px;display:flex;flex-direction:column;gap:10px}
+.tag{margin:0;font-size:13px;color:#5B6B7E}
+.muted{margin:0;font-size:16px;color:#3C4A5C}
+.chips{display:flex;flex-wrap:wrap;gap:10px;font-size:15px}
+.chips span{background:#FFFFFF;border:1px solid #E1E6EC;border-radius:8px;padding:10px 14px}
+.job{background:#FFFFFF;border:1px solid #E1E6EC;border-radius:12px;padding:28px;display:flex;flex-wrap:wrap;gap:12px 32px}
+.job-side{flex:1 1 220px;display:flex;flex-direction:column;gap:4px}
+.job-main{flex:999 1 480px;min-width:0;display:flex;flex-direction:column;gap:8px}
+.b2b{background:#0E1726;color:#E8EDF3;border-radius:12px;padding:32px;display:flex;flex-wrap:wrap;gap:24px 48px}
+.b2b > div{flex:1 1 360px;display:flex;flex-direction:column;gap:14px}
+.b2b p{margin:0;font-size:16px;color:#C7D0DB}
+.b2b ul{margin:0;padding-left:20px;font-size:16px;color:#C7D0DB;display:flex;flex-direction:column;gap:8px}
+.contact{background:#FFFFFF;border:1px solid #E1E6EC;border-radius:16px;padding:48px;display:flex;flex-wrap:wrap;gap:40px;justify-content:space-between;align-items:center}
+.contact-info{flex:1 1 300px;display:flex;flex-direction:column;gap:12px;font-size:15px}
+.contact-info p{margin:0}
+footer{border-top:1px solid #E1E6EC}
+.foot{padding-top:24px;padding-bottom:24px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;font-size:14px;color:#5B6B7E}
+@media (max-width:640px){h1{font-size:38px}h2{font-size:28px}.contact{padding:28px}.hero{padding-top:40px;padding-bottom:64px}}
 </style>
-<style>html{scroll-behavior:smooth}</style>
 </head>
 <body>
-<div style="font-family: 'IBM Plex Sans', system-ui, sans-serif; color: #0E1726; background: #F6F7F9; line-height: 1.55">
 
-<header style="background: #0E1726; color: #E8EDF3">
-<div style="max-width: 1120px; margin: 0 auto; padding: 20px 24px; display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; align-items: center">
-<a href="#top" style="font-family: 'IBM Plex Mono', monospace; font-weight: 500; font-size: 16px; color: #E8EDF3; text-decoration: none">firewall-engineer<span style="color: #8FE3D6">_</span></a>
-<nav style="display: flex; flex-wrap: wrap; gap: 24px; font-size: 15px">
-<a href="#servicii" style="color: #C7D0DB; text-decoration: none">Servicii</a>
-<a href="#experienta" style="color: #C7D0DB; text-decoration: none">Experiență</a>
-<a href="#colaborare" style="color: #C7D0DB; text-decoration: none">Colaborare</a>
-<a href="#contact" style="color: #C7D0DB; text-decoration: none">Contact</a>
+<header class="dark">
+<div class="wrap topbar">
+<a href="#top" class="logo mono">firewall-engineer<span style="color:#8FE3D6">_</span></a>
+<nav class="nav" aria-label="Meniu" data-i18n-aria="navLabel">
+<a href="#servicii" data-i18n="navServices">Servicii</a>
+<a href="#experienta" data-i18n="navExperience">Experiență</a>
+<a href="#colaborare" data-i18n="navCollab">Colaborare</a>
+<a href="#contact" data-i18n="navContact">Contact</a>
+<div class="lang" role="group" aria-label="Limba / Language">
+<button type="button" data-set-lang="ro" aria-pressed="true">RO</button>
+<button type="button" data-set-lang="en" aria-pressed="false">EN</button>
+</div>
 </nav>
 </div>
-<div id="top" style="max-width: 1120px; margin: 0 auto; padding: 72px 24px 96px; display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
-<div style="flex: 999 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
-<p style="margin: 0; font-family: 'IBM Plex Mono', monospace; font-size: 14px; color: #8FE3D6">Disponibil pentru contracte B2B și angajare</p>
-<h1 style="margin: 0; font-size: 56px; line-height: 1.08; font-weight: 700; letter-spacing: -0.02em">Network Security Engineer pentru firewall-uri, VPN și data center</h1>
-<p style="margin: 0; font-size: 20px; color: #C7D0DB; max-width: 660px">Peste 15 ani în IT, dintre care peste 12 în rețele și securitate. Lucrez cu firewall-uri, VPN, data center și suport de nivelul 3. În prezent fac parte din echipa globală de firewall a unui client cu peste 1.000 de dispozitive Cisco ASA/FTD.</p>
-<div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 8px">
-<a href="#contact" style="background: #0F766E; color: #FFFFFF; text-decoration: none; font-weight: 600; font-size: 16px; padding: 14px 24px; border-radius: 8px">Programează o discuție</a>
-<a href="mailto:engineer.firewall123@gmail.com?subject=Cerere%20CV" style="border: 1px solid #3A4A5E; color: #E8EDF3; text-decoration: none; font-weight: 500; font-size: 16px; padding: 13px 24px; border-radius: 8px">Cere CV-ul pe email</a>
+<div id="top" class="wrap hero">
+<div class="hero-main">
+<p class="eyebrow mono" data-i18n="eyebrow">Disponibil pentru contracte B2B</p>
+<h1 data-i18n="h1">Network Security Engineer pentru firewall-uri, VPN și data center</h1>
+<p class="lead" data-i18n="lead">Peste 15 ani în IT, dintre care peste 12 în rețele și securitate. Lucrez cu firewall-uri, VPN, data center și suport de nivelul 3. În prezent fac parte din echipa globală de firewall a unui client cu peste 1.000 de dispozitive Cisco ASA/FTD.</p>
+<div class="btns">
+<a href="#contact" class="btn" data-i18n="ctaTalk">Programează o discuție</a>
+<a href="mailto:engineer.firewall123@gmail.com?subject=Cerere%20CV" class="btn-ghost" data-i18n="ctaCv" data-i18n-href="cvHref">Cere CV-ul pe email</a>
 </div>
 </div>
-<div style="flex: 1 1 300px; display: flex; flex-direction: column; gap: 16px">
-<div style="background: #131D2C; border: 1px solid #2A3A4E; border-radius: 12px; padding: 24px; font-family: 'IBM Plex Mono', monospace; font-size: 14px; line-height: 1.9; color: #C7D0DB">
-<p style="margin: 0 0 8px; color: #8FE3D6">$ show profile</p>
-<p style="margin: 0"><span style="color: #8A98AA">rol&#160;&#160;&#160;&#160;&#160;&#160;</span> Network Security Engineer</p>
-<p style="margin: 0"><span style="color: #8A98AA">experiență</span> 15+ ani în IT</p>
-<p style="margin: 0"><span style="color: #8A98AA">vendori&#160;&#160;</span> Cisco · Check Point · Fortinet · Palo Alto</p>
-<p style="margin: 0"><span style="color: #8A98AA">locație&#160;&#160;</span> București · remote</p>
-<p style="margin: 0"><span style="color: #8A98AA">status&#160;&#160;&#160;</span> <span style="color: #8FE3D6">disponibil</span></p>
-</div>
+<div class="term mono">
+<p class="cmd">$ show profile</p>
+<span class="k" data-i18n="tRole">rol</span><span>Network Security Engineer</span>
+<span class="k" data-i18n="tExp">experiență</span><span data-i18n="tExpV">15+ ani în IT</span>
+<span class="k" data-i18n="tVendors">vendori</span><span>Cisco · Check Point · Fortinet · Palo Alto</span>
+<span class="k" data-i18n="tLoc">locație</span><span data-i18n="tLocV">București · remote</span>
+<span class="k">status</span><span class="c" data-i18n="tStatusV">disponibil</span>
 </div>
 </div>
 </header>
 
-<section id="servicii" style="max-width: 1120px; margin: 0 auto; padding: 96px 24px 48px; display: flex; flex-direction: column; gap: 40px">
-<div style="display: flex; flex-direction: column; gap: 12px; max-width: 680px">
-<p style="margin: 0; font-family: 'IBM Plex Mono', monospace; font-size: 14px; color: #0F766E">01 / Servicii</p>
-<h2 style="margin: 0; font-size: 36px; line-height: 1.2">Cu ce vă pot ajuta</h2>
+<main>
+<section id="servicii" class="wrap" style="padding-top:96px">
+<div class="sec-head">
+<p class="sec-num mono" data-i18n="s1num">01 / Servicii</p>
+<h2 data-i18n="s1title">Cu ce vă pot ajuta</h2>
 </div>
-<div style="display: flex; flex-wrap: wrap; gap: 20px">
-
-<div style="flex: 1 1 300px; background: #FFFFFF; border: 1px solid #E1E6EC; border-radius: 12px; padding: 28px; display: flex; flex-direction: column; gap: 10px">
-<p style="margin: 0; font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #5B6B7E">firewall</p>
-<h3 style="margin: 0; font-size: 20px">Administrare firewall</h3>
-<p style="margin: 0; font-size: 16px; color: #3C4A5C">Configurare, politici și mentenanță pentru Cisco ASA/FTD, Check Point, FortiGate și Palo Alto, inclusiv la scară mare, pe mai multe țări.</p>
-</div>
-
-<div style="flex: 1 1 300px; background: #FFFFFF; border: 1px solid #E1E6EC; border-radius: 12px; padding: 28px; display: flex; flex-direction: column; gap: 10px">
-<p style="margin: 0; font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #5B6B7E">design</p>
-<h3 style="margin: 0; font-size: 20px">Proiectare soluții de securitate</h3>
-<p style="margin: 0; font-size: 16px; color: #3C4A5C">Design tehnic și implementare pentru cereri de securitate, livrate la timp și în buget, în proiecte Agile sau Waterfall.</p>
-</div>
-
-<div style="flex: 1 1 300px; background: #FFFFFF; border: 1px solid #E1E6EC; border-radius: 12px; padding: 28px; display: flex; flex-direction: column; gap: 10px">
-<p style="margin: 0; font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #5B6B7E">vpn</p>
-<h3 style="margin: 0; font-size: 20px">VPN și acces securizat</h3>
-<p style="margin: 0; font-size: 16px; color: #3C4A5C">Conexiuni site-to-site și acces remote, autentificare puternică și segmentarea accesului.</p>
-</div>
-
-<div style="flex: 1 1 300px; background: #FFFFFF; border: 1px solid #E1E6EC; border-radius: 12px; padding: 28px; display: flex; flex-direction: column; gap: 10px">
-<p style="margin: 0; font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #5B6B7E">datacenter</p>
-<h3 style="margin: 0; font-size: 20px">Rețele de data center</h3>
-<p style="margin: 0; font-size: 16px; color: #3C4A5C">Switching Cisco Nexus, load balancing F5, proxy Blue Coat și integrarea lor în infrastructura existentă.</p>
-</div>
-
-<div style="flex: 1 1 300px; background: #FFFFFF; border: 1px solid #E1E6EC; border-radius: 12px; padding: 28px; display: flex; flex-direction: column; gap: 10px">
-<p style="margin: 0; font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #5B6B7E">support</p>
-<h3 style="margin: 0; font-size: 20px">Suport de nivelul 3</h3>
-<p style="margin: 0; font-size: 16px; color: #3C4A5C">Diagnoză și rezolvare pentru incidentele complexe, operațiuni zilnice și preluarea clienților noi.</p>
-</div>
-
-<div style="flex: 1 1 300px; background: #FFFFFF; border: 1px solid #E1E6EC; border-radius: 12px; padding: 28px; display: flex; flex-direction: column; gap: 10px">
-<p style="margin: 0; font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #5B6B7E">docs</p>
-<h3 style="margin: 0; font-size: 20px">Documentație și standarde</h3>
-<p style="margin: 0; font-size: 16px; color: #3C4A5C">Documentație completă pentru rețelele implementate, ghiduri de securitate și propuneri de îmbunătățire a monitorizării.</p>
-</div>
-
+<div class="cards">
+<div class="card"><p class="tag mono">firewall</p><h3 data-i18n="sv1t">Administrare firewall</h3><p class="muted" data-i18n="sv1d">Configurare, politici și mentenanță pentru Cisco ASA/FTD, Check Point, FortiGate și Palo Alto, inclusiv la scară mare, pe mai multe țări.</p></div>
+<div class="card"><p class="tag mono">design</p><h3 data-i18n="sv2t">Proiectare soluții de securitate</h3><p class="muted" data-i18n="sv2d">Design tehnic și implementare pentru cereri de securitate, livrate la timp și în buget, în proiecte Agile sau Waterfall.</p></div>
+<div class="card"><p class="tag mono">vpn</p><h3 data-i18n="sv3t">VPN și acces securizat</h3><p class="muted" data-i18n="sv3d">Conexiuni site-to-site și acces remote, autentificare puternică și segmentarea accesului.</p></div>
+<div class="card"><p class="tag mono">datacenter</p><h3 data-i18n="sv4t">Rețele de data center</h3><p class="muted" data-i18n="sv4d">Switching Cisco Nexus, load balancing F5, proxy Blue Coat și integrarea lor în infrastructura existentă.</p></div>
+<div class="card"><p class="tag mono">support</p><h3 data-i18n="sv5t">Suport de nivelul 3</h3><p class="muted" data-i18n="sv5d">Diagnoză și rezolvare pentru incidentele complexe, operațiuni zilnice și preluarea clienților noi.</p></div>
+<div class="card"><p class="tag mono">docs</p><h3 data-i18n="sv6t">Documentație și standarde</h3><p class="muted" data-i18n="sv6d">Documentație completă pentru rețelele implementate, ghiduri de securitate și propuneri de îmbunătățire a monitorizării.</p></div>
 </div>
 </section>
 
-<section style="max-width: 1120px; margin: 0 auto; padding: 48px 24px; display: flex; flex-direction: column; gap: 24px">
-<div style="display: flex; flex-direction: column; gap: 12px">
-<p style="margin: 0; font-family: 'IBM Plex Mono', monospace; font-size: 14px; color: #0F766E">02 / Tehnologii și certificări</p>
-<h2 style="margin: 0; font-size: 36px; line-height: 1.2">Cu ce lucrez</h2>
+<section class="wrap" style="gap:24px">
+<div class="sec-head">
+<p class="sec-num mono" data-i18n="s2num">02 / Tehnologii și certificări</p>
+<h2 data-i18n="s2title">Cu ce lucrez</h2>
 </div>
-<div style="display: flex; flex-wrap: wrap; gap: 10px; font-family: 'IBM Plex Mono', monospace; font-size: 15px">
-
-<span style="background: #FFFFFF; border: 1px solid #E1E6EC; border-radius: 8px; padding: 10px 14px">Cisco ASA / FTD</span>
-
-<span style="background: #FFFFFF; border: 1px solid #E1E6EC; border-radius: 8px; padding: 10px 14px">Check Point</span>
-
-<span style="background: #FFFFFF; border: 1px solid #E1E6EC; border-radius: 8px; padding: 10px 14px">FortiGate</span>
-
-<span style="background: #FFFFFF; border: 1px solid #E1E6EC; border-radius: 8px; padding: 10px 14px">Palo Alto</span>
-
-<span style="background: #FFFFFF; border: 1px solid #E1E6EC; border-radius: 8px; padding: 10px 14px">Cisco Nexus</span>
-
-<span style="background: #FFFFFF; border: 1px solid #E1E6EC; border-radius: 8px; padding: 10px 14px">F5 Load Balancer</span>
-
-<span style="background: #FFFFFF; border: 1px solid #E1E6EC; border-radius: 8px; padding: 10px 14px">Blue Coat</span>
-
-<span style="background: #FFFFFF; border: 1px solid #E1E6EC; border-radius: 8px; padding: 10px 14px">OpenBSD</span>
-
-<span style="background: #FFFFFF; border: 1px solid #E1E6EC; border-radius: 8px; padding: 10px 14px">Gemalto SafeNet</span>
-
-<span style="background: #FFFFFF; border: 1px solid #E1E6EC; border-radius: 8px; padding: 10px 14px">IPsec VPN</span>
-
-<span style="background: #FFFFFF; border: 1px solid #E1E6EC; border-radius: 8px; padding: 10px 14px">Routing & Switching</span>
-
-<span style="background: #FFFFFF; border: 1px solid #E1E6EC; border-radius: 8px; padding: 10px 14px">VMware</span>
-
+<div class="chips mono">
+<span>Cisco ASA / FTD</span><span>Check Point</span><span>FortiGate</span><span>Palo Alto</span><span>Cisco Nexus</span><span>F5 Load Balancer</span><span>Blue Coat</span><span>OpenBSD</span><span>Gemalto SafeNet</span><span>IPsec VPN</span><span>Routing &amp; Switching</span><span>VMware</span>
 </div>
-<div style="display: flex; flex-wrap: wrap; gap: 20px">
-<div style="flex: 1 1 420px; display: flex; flex-direction: column; gap: 6px">
-<h3 style="margin: 0; font-size: 17px">Certificări</h3>
-<p style="margin: 0; font-size: 16px; color: #3C4A5C">Cisco CCNA Routing &amp; Switching (2014) · Cisco CCNP Switch (2017) · Check Point CCSA R77 (2017) · Fortinet Certified Fundamentals Cybersecurity (2023) · Cisco AI for Networking (2026)</p>
-</div>
-<div style="flex: 1 1 420px; display: flex; flex-direction: column; gap: 6px">
-<h3 style="margin: 0; font-size: 17px">Cursuri</h3>
-<p style="margin: 0; font-size: 16px; color: #3C4A5C">Check Point CCSE R77.30 · Fortinet NSE4 (FortiGate I și II) · CCNP Switch 300-115</p>
-</div>
+<div class="cards">
+<div style="flex:1 1 420px;display:flex;flex-direction:column;gap:6px"><h3 style="font-size:17px" data-i18n="certT">Certificări</h3><p class="muted">Cisco CCNA Routing &amp; Switching (2014) · Cisco CCNP Switch (2017) · Check Point CCSA R77 (2017) · Fortinet Certified Fundamentals Cybersecurity (2023) · Cisco AI for Networking (2026)</p></div>
+<div style="flex:1 1 420px;display:flex;flex-direction:column;gap:6px"><h3 style="font-size:17px" data-i18n="courseT">Cursuri</h3><p class="muted" data-i18n="courseD">Check Point CCSE R77.30 · Fortinet NSE4 (FortiGate I și II) · CCNP Switch 300-115</p></div>
 </div>
 </section>
 
-<section id="experienta" style="max-width: 1120px; margin: 0 auto; padding: 48px 24px; display: flex; flex-direction: column; gap: 40px">
-<div style="display: flex; flex-direction: column; gap: 12px">
-<p style="margin: 0; font-family: 'IBM Plex Mono', monospace; font-size: 14px; color: #0F766E">03 / Experiență</p>
-<h2 style="margin: 0; font-size: 36px; line-height: 1.2">Parcurs profesional</h2>
+<section id="experienta" class="wrap">
+<div class="sec-head">
+<p class="sec-num mono" data-i18n="s3num">03 / Experiență</p>
+<h2 data-i18n="s3title">Parcurs profesional</h2>
 </div>
-<div style="display: flex; flex-direction: column; gap: 16px">
-
-<div style="background: #FFFFFF; border: 1px solid #E1E6EC; border-radius: 12px; padding: 28px; display: flex; flex-wrap: wrap; gap: 12px 32px">
-<div style="flex: 1 1 220px; display: flex; flex-direction: column; gap: 4px">
-<p style="margin: 0; font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #5B6B7E">nov. 2018 – prezent</p>
-<p style="margin: 0; font-size: 16px; font-weight: 600">Companie internațională de servicii IT</p>
-</div>
-<div style="flex: 999 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 8px">
-<h3 style="margin: 0; font-size: 20px">Network Security Engineer</h3>
-<p style="margin: 0; font-size: 16px; color: #3C4A5C">Membru al echipei globale de firewall pentru un client cu peste 1.000 de dispozitive Cisco ASA/FTD. Design tehnic și implementare pentru cereri de securitate, proiecte de mentenanță și îmbunătățire a infrastructurii, definirea de soluții și ghiduri de securitate.</p>
-</div>
-</div>
-
-<div style="background: #FFFFFF; border: 1px solid #E1E6EC; border-radius: 12px; padding: 28px; display: flex; flex-wrap: wrap; gap: 12px 32px">
-<div style="flex: 1 1 220px; display: flex; flex-direction: column; gap: 4px">
-<p style="margin: 0; font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #5B6B7E">aug. 2016 – nov. 2018</p>
-<p style="margin: 0; font-size: 16px; font-weight: 600">Furnizor european de servicii IT și data center, București</p>
-</div>
-<div style="flex: 999 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 8px">
-<h3 style="margin: 0; font-size: 20px">Network & Security Engineer</h3>
-<p style="margin: 0; font-size: 16px; color: #3C4A5C">Operațiuni de rețea pentru clienți și data center, planificarea și implementarea proiectelor noi, suport de nivelul 3 și preluarea clienților noi, pe Check Point, FortiGate, Palo Alto, Cisco ASA, Nexus și F5.</p>
-</div>
-</div>
-
-<div style="background: #FFFFFF; border: 1px solid #E1E6EC; border-radius: 12px; padding: 28px; display: flex; flex-wrap: wrap; gap: 12px 32px">
-<div style="flex: 1 1 220px; display: flex; flex-direction: column; gap: 4px">
-<p style="margin: 0; font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #5B6B7E">nov. 2013 – aug. 2016</p>
-<p style="margin: 0; font-size: 16px; font-weight: 600">Furnizor european de servicii IT și data center, București</p>
-</div>
-<div style="flex: 999 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 8px">
-<h3 style="margin: 0; font-size: 20px">Network & Security Support Engineer</h3>
-<p style="margin: 0; font-size: 16px; color: #3C4A5C">Diagnoza și rezolvarea problemelor de rețea, configurarea și administrarea rețelelor clienților, documentație și îmbunătățirea uneltelor de monitorizare.</p>
-</div>
-</div>
-
-<div style="background: #FFFFFF; border: 1px solid #E1E6EC; border-radius: 12px; padding: 28px; display: flex; flex-wrap: wrap; gap: 12px 32px">
-<div style="flex: 1 1 220px; display: flex; flex-direction: column; gap: 4px">
-<p style="margin: 0; font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #5B6B7E">2011 – 2013</p>
-<p style="margin: 0; font-size: 16px; font-weight: 600">Furnizor de servicii IT · companie din retail</p>
-</div>
-<div style="flex: 999 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 8px">
-<h3 style="margin: 0; font-size: 20px">Support Technician și Help Desk Specialist</h3>
-<p style="margin: 0; font-size: 16px; color: #3C4A5C">Suport de nivelul 1 pentru infrastructura a peste 60 de clienți (peste 2.000 de servere), administrare de rețea și asistență tehnică pentru utilizatori.</p>
-</div>
-</div>
-
+<div style="display:flex;flex-direction:column;gap:16px">
+<div class="job"><div class="job-side"><p class="tag mono" data-i18n="j1p">nov. 2018 – prezent</p><p style="margin:0;font-weight:600" data-i18n="j1c">Companie internațională de servicii IT</p></div><div class="job-main"><h3>Network Security Engineer</h3><p class="muted" data-i18n="j1d">Membru al echipei globale de firewall pentru un client cu peste 1.000 de dispozitive Cisco ASA/FTD. Design tehnic și implementare pentru cereri de securitate, proiecte de mentenanță și îmbunătățire a infrastructurii, definirea de soluții și ghiduri de securitate.</p></div></div>
+<div class="job"><div class="job-side"><p class="tag mono" data-i18n="j2p">aug. 2016 – nov. 2018</p><p style="margin:0;font-weight:600" data-i18n="j2c">Furnizor european de servicii IT și data center, București</p></div><div class="job-main"><h3>Network &amp; Security Engineer</h3><p class="muted" data-i18n="j2d">Operațiuni de rețea pentru clienți și data center, planificarea și implementarea proiectelor noi, suport de nivelul 3 și preluarea clienților noi, pe Check Point, FortiGate, Palo Alto, Cisco ASA, Nexus și F5.</p></div></div>
+<div class="job"><div class="job-side"><p class="tag mono" data-i18n="j3p">nov. 2013 – aug. 2016</p><p style="margin:0;font-weight:600" data-i18n="j3c">Furnizor european de servicii IT și data center, București</p></div><div class="job-main"><h3>Network &amp; Security Support Engineer</h3><p class="muted" data-i18n="j3d">Diagnoza și rezolvarea problemelor de rețea, configurarea și administrarea rețelelor clienților, documentație și îmbunătățirea uneltelor de monitorizare.</p></div></div>
+<div class="job"><div class="job-side"><p class="tag mono">2011 – 2013</p><p style="margin:0;font-weight:600" data-i18n="j4c">Furnizor de servicii IT · companie din retail</p></div><div class="job-main"><h3 data-i18n="j4r">Support Technician și Help Desk Specialist</h3><p class="muted" data-i18n="j4d">Suport de nivelul 1 pentru infrastructura a peste 60 de clienți (peste 2.000 de servere), administrare de rețea și asistență tehnică pentru utilizatori.</p></div></div>
 </div>
 </section>
 
-<section id="colaborare" style="max-width: 1120px; margin: 0 auto; padding: 48px 24px; display: flex; flex-direction: column; gap: 40px">
-<div style="display: flex; flex-direction: column; gap: 12px">
-<p style="margin: 0; font-family: 'IBM Plex Mono', monospace; font-size: 14px; color: #0F766E">04 / Colaborare</p>
-<h2 style="margin: 0; font-size: 36px; line-height: 1.2">Două moduri de a lucra împreună</h2>
+<section id="colaborare" class="wrap">
+<div class="sec-head">
+<p class="sec-num mono" data-i18n="s4num">04 / Colaborare</p>
+<h2 data-i18n="s4title">Cum lucrăm împreună</h2>
 </div>
-<div style="display: flex; flex-wrap: wrap; gap: 20px">
-<div style="flex: 1 1 400px; background: #0E1726; color: #E8EDF3; border-radius: 12px; padding: 32px; display: flex; flex-direction: column; gap: 14px">
-<h3 style="margin: 0; font-size: 24px">Contract B2B</h3>
-<p style="margin: 0; font-size: 16px; color: #C7D0DB">Pentru proiecte de securitate cu început și final clar sau pentru suport pe termen lung, facturat prin [SRL / PFA].</p>
-<ul style="margin: 0; padding-left: 20px; font-size: 16px; color: #C7D0DB; display: flex; flex-direction: column; gap: 6px">
-<li>Proiect fix, tarif orar sau abonament lunar de suport</li>
-<li>Remote sau on-site în București</li>
-<li>Tarif orientativ: [TARIF] / oră</li>
-<li>Disponibilitate: [de la data]</li>
-</ul>
+<div class="b2b">
+<div>
+<h3 style="font-size:24px" data-i18n="b2bT">Contract B2B</h3>
+<p data-i18n="b2bD">Pentru proiecte de securitate cu început și final clar sau pentru suport pe termen lung, pe bază de contract și factură.</p>
 </div>
-<div style="flex: 1 1 400px; background: #FFFFFF; border: 1px solid #E1E6EC; border-radius: 12px; padding: 32px; display: flex; flex-direction: column; gap: 14px">
-<h3 style="margin: 0; font-size: 24px">Angajare</h3>
-<p style="margin: 0; font-size: 16px; color: #3C4A5C">Deschis la roluri în echipe de securitate de rețea, infrastructură sau data center.</p>
-<ul style="margin: 0; padding-left: 20px; font-size: 16px; color: #3C4A5C; display: flex; flex-direction: column; gap: 6px">
-<li>Rol căutat: [Senior Network Security Engineer / Team Lead]</li>
-<li>Locație: București, hibrid sau remote</li>
-<li>Limbi: română, engleză (nivel profesional)</li>
-<li>Preaviz: [X săptămâni]</li>
+<div>
+<ul>
+<li data-i18n="b2b1">Proiect fix, tarif orar sau abonament lunar de suport</li>
+<li data-i18n="b2b2">Remote sau on-site în București</li>
+<li data-i18n="b2b3">Tarif: stabilit în funcție de complexitatea și durata proiectului</li>
+<li data-i18n="b2b4">Disponibilitate: flexibilă, de discutat pentru fiecare proiect</li>
 </ul>
 </div>
 </div>
 </section>
 
-<section id="contact" style="max-width: 1120px; margin: 0 auto; padding: 48px 24px 96px">
-<div style="background: #FFFFFF; border: 1px solid #E1E6EC; border-radius: 16px; padding: 48px; display: flex; flex-wrap: wrap; gap: 40px; justify-content: space-between; align-items: center">
-<div style="flex: 999 1 420px; display: flex; flex-direction: column; gap: 12px">
-<p style="margin: 0; font-family: 'IBM Plex Mono', monospace; font-size: 14px; color: #0F766E">05 / Contact</p>
-<h2 style="margin: 0; font-size: 36px; line-height: 1.2">Hai să discutăm despre securitatea rețelei tale</h2>
-<p style="margin: 0; font-size: 17px; color: #3C4A5C">Răspund de obicei în [24 de ore]. Spune-mi pe scurt de ce ai nevoie și revin cu o propunere.</p>
+<section id="contact" class="wrap" style="padding-bottom:96px">
+<div class="contact">
+<div style="flex:999 1 420px;display:flex;flex-direction:column;gap:12px">
+<p class="sec-num mono" data-i18n="s5num">05 / Contact</p>
+<h2 data-i18n="s5title">Hai să discutăm despre securitatea rețelei tale</h2>
+<p class="muted" style="font-size:17px" data-i18n="s5d">Spune-mi pe scurt de ce ai nevoie și revin cu o propunere.</p>
 </div>
-<div style="flex: 1 1 300px; display: flex; flex-direction: column; gap: 12px; font-size: 16px">
-<a href="mailto:engineer.firewall123@gmail.com?subject=Colaborare%20-%20securitate%20de%20re%C8%9Bea" style="background: #0F766E; color: #FFFFFF; text-decoration: none; font-weight: 600; padding: 14px 24px; border-radius: 8px; text-align: center">Trimite un email</a>
-<p style="margin: 0; font-family: 'IBM Plex Mono', monospace; font-size: 15px"><a href="mailto:engineer.firewall123@gmail.com">engineer.firewall123@gmail.com</a></p>
-<p style="margin: 0; font-family: 'IBM Plex Mono', monospace; font-size: 15px"><a href="tel:+40750206928">+40 750 206 928</a></p>
-<p style="margin: 0; font-family: 'IBM Plex Mono', monospace; font-size: 15px">Profil LinkedIn și CV complet, la cerere</p>
+<div class="contact-info mono">
+<a href="mailto:engineer.firewall123@gmail.com?subject=Colaborare%20-%20securitate%20de%20re%C8%9Bea" class="btn" style="font-family:'IBM Plex Sans',system-ui,sans-serif" data-i18n="ctaMail" data-i18n-href="mailHref">Trimite un email</a>
+<p><a href="mailto:engineer.firewall123@gmail.com">engineer.firewall123@gmail.com</a></p>
+<p><a href="tel:+40750206928">+40 750 206 928</a></p>
+<p data-i18n="cvNote">Profil LinkedIn și CV complet, la cerere</p>
 </div>
 </div>
 </section>
+</main>
 
-<footer style="border-top: 1px solid #E1E6EC">
-<div style="max-width: 1120px; margin: 0 auto; padding: 24px; display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; font-size: 14px; color: #5B6B7E">
+<footer>
+<div class="wrap foot">
 <span>© 2026 firewall-engineer</span>
-<span>[Denumire SRL] · CUI [XXXXXXXX]</span>
+<span data-i18n="footNote">Network Security Engineer · București</span>
 </div>
 </footer>
 
-</div>
+<script>
+(function () {
+  var mail = 'mailto:engineer.firewall123@gmail.com';
+  var T = {
+    en: {
+      _title: 'firewall-engineer – Network Security Engineer',
+      _desc: 'Network Security Engineer with 15+ years in IT: firewalls, VPN, data center. Available for B2B contracts.',
+      navLabel: 'Menu', navServices: 'Services', navExperience: 'Experience', navCollab: 'Engagement', navContact: 'Contact',
+      eyebrow: 'Available for B2B contracts',
+      h1: 'Network Security Engineer for firewalls, VPN and data center',
+      lead: '15+ years in IT, 12+ of them in networking and security. I work with firewalls, VPN, data center and 3rd-line support. I am currently part of the global firewall team for a client running more than 1,000 Cisco ASA/FTD devices.',
+      ctaTalk: 'Book a call', ctaCv: 'Request my CV by email', cvHref: mail + '?subject=CV%20request',
+      tRole: 'role', tExp: 'experience', tExpV: '15+ years in IT', tVendors: 'vendors', tLoc: 'location', tLocV: 'Bucharest · remote', tStatusV: 'available',
+      s1num: '01 / Services', s1title: 'How I can help',
+      sv1t: 'Firewall management', sv1d: 'Configuration, policies and maintenance for Cisco ASA/FTD, Check Point, FortiGate and Palo Alto, including large multi-country estates.',
+      sv2t: 'Security solution design', sv2d: 'Technical design and implementation of security requests, delivered on time and on budget, in Agile or Waterfall projects.',
+      sv3t: 'VPN and secure access', sv3d: 'Site-to-site and remote access connections, strong authentication and access segmentation.',
+      sv4t: 'Data center networking', sv4d: 'Cisco Nexus switching, F5 load balancing, Blue Coat proxy and their integration into existing infrastructure.',
+      sv5t: '3rd-line support', sv5d: 'Diagnosis and resolution of complex incidents, day-to-day operations and new customer onboarding.',
+      sv6t: 'Documentation and standards', sv6d: 'Complete documentation for implemented networks, security guidelines and proposals to improve monitoring.',
+      s2num: '02 / Technologies and certifications', s2title: 'What I work with',
+      certT: 'Certifications', courseT: 'Courses', courseD: 'Check Point CCSE R77.30 · Fortinet NSE4 (FortiGate I and II) · CCNP Switch 300-115',
+      s3num: '03 / Experience', s3title: 'Career path',
+      j1p: 'Nov 2018 – present', j1c: 'International IT services company',
+      j1d: 'Member of the global firewall team for a client with more than 1,000 Cisco ASA/FTD devices. Technical design and implementation of security requests, infrastructure maintenance and improvement projects, definition of security solutions and guidelines.',
+      j2p: 'Aug 2016 – Nov 2018', j2c: 'European IT and data center services provider, Bucharest',
+      j2d: 'Network operations for customers and the data center, planning and implementing new projects, 3rd-line support and new customer onboarding, on Check Point, FortiGate, Palo Alto, Cisco ASA, Nexus and F5.',
+      j3p: 'Nov 2013 – Aug 2016', j3c: 'European IT and data center services provider, Bucharest',
+      j3d: 'Diagnosing and resolving network issues, configuring and managing customer networks, documentation and improving monitoring tools.',
+      j4c: 'IT services provider · retail company', j4r: 'Support Technician and Help Desk Specialist',
+      j4d: '1st-line support for the infrastructure of 60+ customers (2,000+ servers), network administration and technical assistance for users.',
+      s4num: '04 / Engagement', s4title: 'How we work together',
+      b2bT: 'B2B contract', b2bD: 'For security projects with a clear start and end, or for long-term support, under contract and invoice.',
+      b2b1: 'Fixed-price project, hourly rate or monthly support retainer', b2b2: 'Remote or on-site in Bucharest',
+      b2b3: 'Rate: based on the complexity and length of the project', b2b4: 'Availability: flexible, agreed for each project',
+      s5num: '05 / Contact', s5title: 'Let’s talk about your network security',
+      s5d: 'Tell me briefly what you need and I will come back with a proposal.',
+      ctaMail: 'Send an email', mailHref: mail + '?subject=Network%20security%20engagement',
+      cvNote: 'LinkedIn profile and full CV on request', footNote: 'Network Security Engineer · Bucharest'
+    }
+  };
+  var ro = {};
+  document.querySelectorAll('[data-i18n]').forEach(function (el) { ro[el.getAttribute('data-i18n')] = el.textContent; });
+  document.querySelectorAll('[data-i18n-href]').forEach(function (el) { ro[el.getAttribute('data-i18n-href')] = el.getAttribute('href'); });
+  document.querySelectorAll('[data-i18n-aria]').forEach(function (el) { ro[el.getAttribute('data-i18n-aria')] = el.getAttribute('aria-label'); });
+  ro._title = document.title;
+  ro._desc = document.querySelector('meta[name="description"]').getAttribute('content');
+  T.ro = ro;
+
+  function apply(lang) {
+    var d = T[lang] || T.ro;
+    document.documentElement.lang = lang;
+    document.querySelectorAll('[data-i18n]').forEach(function (el) { var k = el.getAttribute('data-i18n'); if (d[k]) el.textContent = d[k]; });
+    document.querySelectorAll('[data-i18n-href]').forEach(function (el) { var k = el.getAttribute('data-i18n-href'); if (d[k]) el.setAttribute('href', d[k]); });
+    document.querySelectorAll('[data-i18n-aria]').forEach(function (el) { var k = el.getAttribute('data-i18n-aria'); if (d[k]) el.setAttribute('aria-label', d[k]); });
+    document.title = d._title;
+    document.querySelector('meta[name="description"]').setAttribute('content', d._desc);
+    document.querySelectorAll('[data-set-lang]').forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-set-lang') === lang)); });
+    try { localStorage.setItem('lang', lang); } catch (e) {}
+  }
+
+  var initial = 'ro';
+  try {
+    var q = new URLSearchParams(location.search).get('lang');
+    var saved = localStorage.getItem('lang');
+    if (q === 'en' || q === 'ro') initial = q;
+    else if (saved === 'en' || saved === 'ro') initial = saved;
+    else if (!/^ro\b/i.test(navigator.language || '')) initial = 'en';
+  } catch (e) {}
+  if (initial !== 'ro') apply(initial);
+
+  document.querySelectorAll('[data-set-lang]').forEach(function (b) {
+    b.addEventListener('click', function () { apply(b.getAttribute('data-set-lang')); });
+  });
+})();
+</script>
 </body>
 </html>

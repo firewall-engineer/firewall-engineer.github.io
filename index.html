@@ -57,9 +57,17 @@ h3{margin:0;font-size:20px}
 .contact{background:#FFFFFF;border:1px solid #E1E6EC;border-radius:16px;padding:48px;display:flex;flex-wrap:wrap;gap:40px;justify-content:space-between;align-items:center}
 .contact-info{flex:1 1 300px;display:flex;flex-direction:column;gap:12px;font-size:15px}
 .contact-info p{margin:0}
+.cert-grid{display:flex;flex-direction:column;gap:32px}
+.cert-col{display:flex;flex-direction:column;gap:14px}
+.cert-h{font-size:22px}
+.cert-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+.cert{background:#FFFFFF;border:1px solid #E1E6EC;border-radius:10px;padding:16px 20px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 20px}
+.cert-y{flex:0 0 48px;font-size:14px;font-weight:500;color:#0F766E}
+.cert-n{flex:1 1 320px;font-size:17px;font-weight:600}
+.cert-v{font-size:13px;color:#3C4A5C;background:#EEF2F5;border-radius:6px;padding:4px 10px}
 footer{border-top:1px solid #E1E6EC}
 .foot{padding-top:24px;padding-bottom:24px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;font-size:14px;color:#5B6B7E}
-@media (max-width:640px){h1{font-size:38px}h2{font-size:28px}.contact{padding:28px}.hero{padding-top:40px;padding-bottom:64px}}
+@media (max-width:640px){.cert-y:empty{display:none}h1{font-size:38px}h2{font-size:28px}.contact{padding:28px}.hero{padding-top:40px;padding-bottom:64px}}
 </style>
 </head>
 <body>
@@ -123,9 +131,25 @@ footer{border-top:1px solid #E1E6EC}
 <div class="chips mono">
 <span>Cisco ASA / FTD</span><span>Check Point</span><span>FortiGate</span><span>Palo Alto</span><span>Cisco Nexus</span><span>F5 Load Balancer</span><span>Blue Coat</span><span>OpenBSD</span><span>Gemalto SafeNet</span><span>IPsec VPN</span><span>Routing &amp; Switching</span><span>VMware</span>
 </div>
-<div class="cards">
-<div style="flex:1 1 420px;display:flex;flex-direction:column;gap:6px"><h3 style="font-size:17px" data-i18n="certT">Certificări</h3><p class="muted">Cisco CCNA Routing &amp; Switching (2014) · Cisco CCNP Switch (2017) · Check Point CCSA R77 (2017) · Fortinet Certified Fundamentals Cybersecurity (2023) · Cisco AI for Networking (2026)</p></div>
-<div style="flex:1 1 420px;display:flex;flex-direction:column;gap:6px"><h3 style="font-size:17px" data-i18n="courseT">Cursuri</h3><p class="muted" data-i18n="courseD">Check Point CCSE R77.30 · Fortinet NSE4 (FortiGate I și II) · CCNP Switch 300-115</p></div>
+<div class="cert-grid">
+<div class="cert-col">
+<h3 class="cert-h" data-i18n="certT">Certificări</h3>
+<ul class="cert-list">
+<li class="cert"><span class="cert-y mono">2026</span><span class="cert-n">AI for Networking</span><span class="cert-v mono">Cisco</span></li>
+<li class="cert"><span class="cert-y mono">2023</span><span class="cert-n">Fortinet Certified Fundamentals Cybersecurity</span><span class="cert-v mono">Fortinet</span></li>
+<li class="cert"><span class="cert-y mono">2017</span><span class="cert-n">CCSA R77 – Certified Security Administrator</span><span class="cert-v mono">Check Point</span></li>
+<li class="cert"><span class="cert-y mono">2017</span><span class="cert-n">CCNP Switch – Implementing Cisco IP Switched Networks</span><span class="cert-v mono">Cisco</span></li>
+<li class="cert"><span class="cert-y mono">2014</span><span class="cert-n">CCNA Routing &amp; Switching</span><span class="cert-v mono">Cisco</span></li>
+</ul>
+</div>
+<div class="cert-col">
+<h3 class="cert-h" data-i18n="courseT">Cursuri</h3>
+<ul class="cert-list">
+<li class="cert"><span class="cert-y mono"></span><span class="cert-n">CCSE R77.30 – Certified Security Expert</span><span class="cert-v mono">Check Point</span></li>
+<li class="cert"><span class="cert-y mono"></span><span class="cert-n" data-i18n="crs2">NSE4 – FortiGate I și II</span><span class="cert-v mono">Fortinet</span></li>
+<li class="cert"><span class="cert-y mono"></span><span class="cert-n">CCNP Switch 300-115</span><span class="cert-v mono">Cisco</span></li>
+</ul>
+</div>
 </div>
 </section>
 
@@ -208,7 +232,7 @@ footer{border-top:1px solid #E1E6EC}
       sv5t: '3rd-line support', sv5d: 'Diagnosis and resolution of complex incidents, day-to-day operations and new customer onboarding.',
       sv6t: 'Documentation and standards', sv6d: 'Complete documentation for implemented networks, security guidelines and proposals to improve monitoring.',
       s2num: '02 / Technologies and certifications', s2title: 'What I work with',
-      certT: 'Certifications', courseT: 'Courses', courseD: 'Check Point CCSE R77.30 · Fortinet NSE4 (FortiGate I and II) · CCNP Switch 300-115',
+      certT: 'Certifications', courseT: 'Courses', crs2: 'NSE4 – FortiGate I and II',
       s3num: '03 / Experience', s3title: 'Career path',
       j1p: 'Nov 2018 – present', j1c: 'International IT services company',
       j1d: 'Member of the global firewall team for a client with more than 1,000 Cisco ASA/FTD devices. Technical design and implementation of security requests, infrastructure maintenance and improvement projects, definition of security solutions and guidelines.',
